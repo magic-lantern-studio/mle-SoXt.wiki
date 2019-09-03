@@ -1,8 +1,8 @@
-# Welcome to Coin3D-SoXt!
+# Welcome to mle-SoXt!
 
-Coin3D-SoXt is a Linux/Unix Xt GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. It is API compatible with Open Inventor 2.1.
+mle-SoXt is a Linux/Unix Xt GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. mle-SoXt is derived from SoXt v1.3.0 with modifications made to support the WizzerWorks Magic Lantern projects.
 
-Coin3D-SoXt is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
+mle-SoXt is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
 
 ## Coin3D Licensing
 
@@ -23,4 +23,3 @@ Coin3D-SoXt is built using Linux/Unix Autoconf tools. It is maintained and teste
 For information on how to build Coin3D-SoXt:
 
 * [[SoXt Build Environment]]
-
