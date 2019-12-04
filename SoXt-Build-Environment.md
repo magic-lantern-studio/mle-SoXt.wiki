@@ -13,10 +13,10 @@ This page descibes how to build the SoXt GUI for Coin 3D.
 -----
 
 ## Download the Source
-The Wizzer Works Coin 3D SoXt source code resides on Github (https://github.com/coin3d/Coin3D-SoXt). It is in a Git repository and the following command can be used to retrieve the source:
+The Wizzer Works Coin 3D SoXt source code resides on Github (https://github.com/coin3d/mle-SoXt). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~~
-git clone git@github.com:coin3d/Coin3D-SoXt.git coin3d-soxt-code
+git clone git@github.com:coin3d/mle-SoXt.git coin3d-soxt-code
 ~~~~~
 
 ### Use the Magic Lantern Branch
@@ -29,7 +29,7 @@ git checkout magiclantern
 Note that the master branch contains the source from the original Coin3D SoXt v1.5.0 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
 ## SoXt Build Instructions
-These instructions focus on building the SoXt GUI library using the Wizzer Works source distribution. The instructions are geared towards an Ubuntu 14.04 LTS host development platform.
+These instructions focus on building the SoXt GUI library using the Wizzer Works source distribution. The instructions are geared towards an Ubuntu 16.04 LTS host development platform.
 
 ### Dependencies
 SoXt has the following dependencies:
