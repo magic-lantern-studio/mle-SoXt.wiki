@@ -16,7 +16,7 @@ This project was created to provide a working version of SoXt that is compatible
 This version of SoXt should work independently of Magic Lantern and may be used for projects that are not related to the Wizzer Works technology. The ***master*** branch is the original source obtained from the Bitbucket web site. The ***magiclantern*** branch contains the modifications made to support Magic Lantern. The modifications are documented at [Coin 3.1.3 Modifications](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-3.1.3-Modifications).
 
 ## Build Environment
-This library is dependent on the [Coin3D](https://github.com/coin3d/Coin3D) project. Please build and install that project prior to building SoXt.
+This library is dependent on the [Coin3D](https://github.com/coin3d/mle-coin3d) project. Please build and install that project prior to building SoXt.
 
 Coin3D-SoXt is built using Linux/Unix Autoconf tools. It is maintained and tested on the Ubuntu 14.04 LTS 64-bit platform, although it should build for other Linux distributons.
 
