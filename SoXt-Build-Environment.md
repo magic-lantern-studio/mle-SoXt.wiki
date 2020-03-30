@@ -13,10 +13,10 @@ This page descibes how to build the SoXt GUI for Coin 3D.
 -----
 
 ## Download the Source
-The Wizzer Works Coin 3D SoXt source code resides on Github (https://github.com/coin3d/mle-SoXt). It is in a Git repository and the following command can be used to retrieve the source:
+The Wizzer Works Coin 3D SoXt source code resides on Github (https://github.com/magic-lantern-studio/mle-SoXt). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~~
-git clone git@github.com:coin3d/mle-SoXt.git coin3d-soxt-code
+git clone git@github.com:magic-lantern-studio/mle-SoXt.git coin3d-soxt-code
 ~~~~~
 
 ### Use the Magic Lantern Branch
