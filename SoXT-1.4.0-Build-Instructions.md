@@ -2,6 +2,9 @@ This page describes how to build version 1.4.0 the SoXt GUI for Coin 3D. These i
 
 ## Table of Contents
 * [Download the Source](#download-the-source)
+* [SoXt Build Instructions](#soxt-build-instructions)
+  * [Dependencies](#dependencies)
+  * [Run CMake](#run-cmake)
 
 # Download the Source
 
@@ -22,3 +25,13 @@ SoXt has the following dependencies:
 ````
 sudo apt-get install libmotif-dev libxmu-dev libxpm-dev
 ````
+
+## Run CMake
+
+Use _cmake_ to generate a build environment with UNIX Makefiles.
+
+````
+cmake -Hsoxt -Bsoxt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOQT_BUILD_DOCUMENTATION=OFF
+````
+
+This will create a soxt_build directory containing the build Makefile hierarchy.
