@@ -26,7 +26,7 @@ To build the source modified for the Wizzer Works Magic Lantern project, switch 
 git checkout magiclantern
 ~~~~~
 
-Note that the master branch contains the source from the original Coin3D SoXt v1.5.0 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
+Note that the master branch contains the source from the original Coin3D SoXt v1.3.0 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
 ## SoXt Build Instructions
 These instructions focus on building the SoXt GUI library using the Wizzer Works source distribution. The instructions are geared towards an Ubuntu 16.04 LTS host development platform.
