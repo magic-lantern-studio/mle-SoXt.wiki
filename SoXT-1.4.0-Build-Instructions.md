@@ -54,3 +54,5 @@ To install the library, header files and documentation, do the following:
 ````
 $ make install
 ````
+
+The library will be installed in _/usr/local/lib/libSoXt.so_. The header files will be installed in the _/usr/local/include_ directory. HTML pages are populated in the _/usr/local/share/doc/soxt/html_ directory. The manual pages are installed into _/usr/local/man_.
