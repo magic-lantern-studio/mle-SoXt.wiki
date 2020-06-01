@@ -2,6 +2,7 @@ This page describes how to build version 1.4.0 the SoXt GUI for Coin 3D. These i
 
 ## Table of Contents
 * [Download the Source](#download-the-source)
+* [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
 * [SoXt Build Instructions](#soxt-build-instructions)
   * [Dependencies](#dependencies)
   * [Run CMake](#run-cmake)
@@ -22,7 +23,7 @@ To build the source modified for the Wizzer Works Magic Lantern project, switch 
 ````
 $ cd soxt
 $ git checkout magiclantern
-# cd ..
+$ cd ..
 ````
 
 Note that the master branch contains the source from the original Coin3D SoXt v1.4.0 repository. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern
