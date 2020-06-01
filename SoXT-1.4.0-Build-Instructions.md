@@ -16,6 +16,17 @@ The Coin 3D SoXt source code resides on Github (https://github.com/coin3d/soxt).
 $ git clone --recurse-submodules https://github.com/coin3d/soxt soxt
 ````
 
+# Use the Magic Lantern Branch
+To build the source modified for the Wizzer Works Magic Lantern project, switch to the _magiclantern_ branch:
+
+````
+$ cd soxt
+$ git checkout magiclantern
+# cd ..
+````
+
+Note that the master branch contains the source from the original Coin3D SoXt v1.4.0 repository. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern
+
 # SoXT Build Instructions
 
 These instructions focus on building the SoXt GUI library using CMake. The instructions are geared towards an Ubuntu 18.04 LTS host development platform.
