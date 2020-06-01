@@ -10,9 +10,7 @@ From 1998 to 2011 Coin3D was developed and maintained by Systems in Motion (SIM)
 
 The current Coin3D software has been moved to Github at https://github.com/coin3d.
 
-````
 The old web site www.coin3d.org has been shut down and is no longer functional. The [Bitbucket web site](https://bitbucket.org/Coin3D/coin/wiki/Home) has been deprecated; use Github.
-````
 
 ## Wizzer Works Offering
 This project was created to provide a working version of SoXt that is compatible with the Wizzer Works Magic Lantern project. Future versions of Magic Lantern will target [soxt which is now hosted on Github](https://github.com/coin3d/soxt).
