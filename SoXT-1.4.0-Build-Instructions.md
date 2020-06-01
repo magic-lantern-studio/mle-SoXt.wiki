@@ -19,10 +19,10 @@ $ sudo apt-get install libmotif-dev libxmu-dev libxpm-dev cmake
 
 # Download the Source
 
-The Coin 3D SoXt source code resides on Github (https://github.com/coin3d/soxt). It is in a Git repository and the following command can be used to retrieve the source:
+The Coin 3D SoXt source code resides on Github (https://github.com/magic-lantern-studio/soxt). It is in a Git repository and the following command can be used to retrieve the source:
 
 ````
-$ git clone --recurse-submodules https://github.com/coin3d/soxt soxt
+$ git clone --recurse-submodules https://github.com/magic-lantern-studio/soxt soxt
 ````
 
 # Use the Magic Lantern Branch
@@ -35,7 +35,7 @@ $ git checkout magiclantern
 $ cd ..
 ````
 
-Note that the master branch contains the source from the original Coin3D SoXt v1.4.0 repository. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern
+Note that the master branch contains the source from the original Coin3D SoXt v1.4.0 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern
 
 # SoXT Build Instructions
 
