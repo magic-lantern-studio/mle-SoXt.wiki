@@ -1,13 +1,21 @@
 This page describes how to build version 1.4.0 the SoXt GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the [BuildWithCMake](https://github.com/coin3d/coin/wiki/BuildWithCMake) wiki page in the coin project.
 
 ## Table of Contents
+* [Dependencies](#dependencies)
 * [Download the Source](#download-the-source)
 * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
 * [SoXt Build Instructions](#soxt-build-instructions)
-  * [Dependencies](#dependencies)
   * [Run CMake](#run-cmake)
   * [Build SoXt](#build-soxt)
   * [Install SoXt](#install-soxt)
+
+# Dependencies
+
+SoXt has the following dependencies:
+
+````
+$ sudo apt-get install libmotif-dev libxmu-dev libxpm-dev cmake
+````
 
 # Download the Source
 
@@ -18,6 +26,7 @@ $ git clone --recurse-submodules https://github.com/coin3d/soxt soxt
 ````
 
 # Use the Magic Lantern Branch
+
 To build the source modified for the Wizzer Works Magic Lantern project, switch to the _magiclantern_ branch:
 
 ````
@@ -31,14 +40,6 @@ Note that the master branch contains the source from the original Coin3D SoXt v1
 # SoXT Build Instructions
 
 These instructions focus on building the SoXt GUI library using CMake. The instructions are geared towards an Ubuntu 18.04 LTS host development platform.
-
-## Dependencies
-
-SoXt has the following dependencies:
-
-````
-$ sudo apt-get install libmotif-dev libxmu-dev libxpm-dev
-````
 
 ## Run CMake
 
