@@ -1,1 +1,1 @@
-Copyright (C) 2020 Wizzer Works
+Copyright (C) 2020-2024 Wizzer Works
