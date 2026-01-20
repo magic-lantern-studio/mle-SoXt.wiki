@@ -1,5 +1,10 @@
 # Welcome to mle-SoXt!
 
+>[!Note]
+>
+> This project is no longer supported and will soon be removed from this organization.
+> Please see the https://github.com/magic-lantern-studio/SoXt project instead for current support for this library.
+
 mle-SoXt is a Linux/Unix Xt GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. mle-SoXt is derived from SoXt v1.3.0 with modifications made to support the WizzerWorks Magic Lantern projects.
 
 mle-SoXt is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
@@ -9,8 +14,6 @@ mle-SoXt is Free Software, published under the [BSD 3-clause license](http://ope
 From 1998 to 2011 Coin3D was developed and maintained by Systems in Motion (SIM), later renamed to Kongsberg SIM, later merged into the parent company Kongsberg Oil & Gas Technologies (Kongsberg). During this period Coin3D was available under a dual licensing scheme, offering the choice between GPL or a Professional Edition License. Mid-2011, Kongsberg decided to end Coin3D as a commercial product due to diminishing demand and changing business focus. As a service to the user community Kongsberg re-licensed Coin3D under the BSD 3-clause license.
 
 The current Coin3D software has been moved to Github at https://github.com/coin3d.
-
-The old web site www.coin3d.org has been shut down and is no longer functional. The [Bitbucket web site](https://bitbucket.org/Coin3D/coin/wiki/Home) has been deprecated; use Github.
 
 ## Wizzer Works Offering
 This project was created to provide a working version of SoXt that is compatible with the Wizzer Works Magic Lantern project. Future versions of Magic Lantern will target [soxt which is now hosted on Github](https://github.com/coin3d/soxt).
